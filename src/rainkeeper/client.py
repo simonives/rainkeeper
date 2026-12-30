@@ -1,6 +1,8 @@
 """Thin async HTTP wrapper around the Raindrop.io REST API v1."""
 import asyncio
+
 import httpx
+
 from .config import BASE_URL, get_auth_header
 
 _MAX_PER_PAGE = 50
