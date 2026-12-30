@@ -16,6 +16,8 @@ This file is authoritative for all rainkeeper work — no parent CLAUDE.md exist
 ## Instructions
 
 **Commands:**
+- Lint: `ruff check src/`
+- Verify skill: run `.claude/skills/verify/SKILL.md` before closing a code change.
 - Branch naming: `feat/`, `fix/`, `docs/`, `chore/`. All work on a feature branch, PR into `main` — never commit directly to `main`.
 - Mandatory workflow for any new feature or significant change: `/brainstorming` (before any implementation, no exceptions for perceived simplicity) → `/writing-plans` (plan written to `docs/superpowers/specs/` and committed before coding) → `/test-driven-development` (no production code without a failing test first) → `/verification-before-completion` (before marking any task done) → `/finishing-a-development-branch` (before raising a PR).
 - For bug fixes: write the failing test that reproduces the bug first, then fix. No exception.
